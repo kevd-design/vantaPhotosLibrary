@@ -1,0 +1,52 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// A photography category / service area (e.g. "Fences · Wood & privacy").
+model Category {
+  id        String   @id @default(cuid())
+  name      String   @unique
+  slug      String   @unique
+  sortOrder Int      @default(0)
+  images    Image[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("categories")
+}
+
+// A single photo record within a category ("slot").
+model Image {
+  id         String   @id @default(cuid())
+  categoryId String
+  category   Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  slot       String // human label, e.g. "Cedar privacy fence"
+  slug       String // derived from slot, used in the canonical filename
+  searchTerm String // stock-search query, e.g. "cedar privacy fence"
+
+  tier   String // "A" verified / "B" to source
+  engine String // "pexels" (only engine today, kept open for future)
+
+  pexelsId String?
+
+  creditBy    String?
+  creditByUrl String?
+  creditUrl   String?
+
+  filePath String? // optional explicit override; otherwise derived from category/slug
+
+  flagReason String? // null | wont-display | wrong-subject | bad-photo | duplicate
+
+  sortOrder Int      @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([categoryId, slug])
+  @@map("images")
+}
