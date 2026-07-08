@@ -50,6 +50,8 @@ export async function GET(req: NextRequest) {
       headers: {
         // Public consumers can cache this briefly at the edge; tune as needed.
         "Cache-Control": "public, max-age=60, stale-while-revalidate=300",
+        // Public read-only feed — other design systems fetch this directly from the browser.
+        "Access-Control-Allow-Origin": "*",
       },
     }
   );
