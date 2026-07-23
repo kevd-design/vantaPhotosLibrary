@@ -14,6 +14,24 @@ export function flagLabel(id: string | null): string | null {
   return FLAG_REASONS.find((r) => r.id === id)?.label ?? id;
 }
 
+export const ORIENTATIONS = ["landscape", "portrait", "square"] as const;
+export type Orientation = (typeof ORIENTATIONS)[number];
+
+/** Derive orientation from dimensions. Kept as the single definition so ingest,
+ *  backfill and the manifest can never disagree about where the cutoffs are. */
+export function orientationOf(width: number | null, height: number | null): Orientation | null {
+  if (!width || !height) return null;
+  const ratio = width / height;
+  if (ratio > 1.25) return "landscape";
+  if (ratio < 0.8) return "portrait";
+  return "square";
+}
+
+export const FOCALS = ["top", "center", "bottom"] as const;
+export type Focal = (typeof FOCALS)[number];
+
+export const STAGES = ["finished", "in-progress", "site-prep"] as const;
+
 export function pexelsCDN(id: string, w: number): string {
   return `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${w}`;
 }
@@ -60,6 +78,13 @@ export type ManifestImage = {
   source: string;
   license: string;
   flag: string | null;
+  // Shape metadata — see the note in prisma/schema.prisma. Consumers pick a
+  // placeholder by shape so the design survives the real photo arriving.
+  width: number | null;
+  height: number | null;
+  orientation: string | null;
+  focal: string;
+  stage: string | null;
   credit: { photographer: string; photographerUrl: string | null; photoUrl: string | null } | null;
 };
 
@@ -78,6 +103,11 @@ export function toManifestImage(image: Image & { category: Category }): Manifest
     source: sourceOf(image),
     license: licenseOf(image),
     flag: flagLabel(image.flagReason),
+    width: image.width,
+    height: image.height,
+    orientation: image.orientation ?? orientationOf(image.width, image.height),
+    focal: image.focal,
+    stage: image.stage,
     credit: image.creditBy
       ? { photographer: image.creditBy, photographerUrl: image.creditByUrl, photoUrl: image.creditUrl }
       : null,

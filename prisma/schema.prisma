@@ -35,6 +35,31 @@ model Image {
 
   pexelsId String?
 
+  // ── Shape metadata ──────────────────────────────────────────────────────
+  // This library is a PLACEHOLDER library: real client photography is delivered
+  // locally to the site that needs it and never lives here. Its job is to offer
+  // stand-ins of the same SHAPE as the real thing, so a design built against a
+  // placeholder does not break when the real photo arrives.
+  //
+  // Real supply (Ryan's set, indexed 2026-07): 38 portrait / 7 landscape / 5 square,
+  // and 38% of it is mid-build rather than finished. Consumers select on these.
+  width  Int?
+  height Int?
+
+  // landscape (ratio > 1.25) | portrait (< 0.8) | square. Derived from width/height
+  // on ingest and stored so the manifest can be filtered without arithmetic.
+  orientation String?
+
+  // Where the subject/safe area sits, mapped to CSS object-position by consuming
+  // components. CLOSED VOCABULARY: top | center | bottom. Never a percentage —
+  // arbitrary values push the decision back to the call site, which is what turns
+  // a design system into fifty bespoke ones.
+  focal String @default("center")
+
+  // finished | in-progress | site-prep. The library was 100% finished glamour
+  // shots, so process treatments had nothing to design against.
+  stage String?
+
   creditBy    String?
   creditByUrl String?
   creditUrl   String?
@@ -48,5 +73,7 @@ model Image {
   updatedAt DateTime @updatedAt
 
   @@unique([categoryId, slug])
+  @@index([orientation])
+  @@index([stage])
   @@map("images")
 }

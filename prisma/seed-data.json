@@ -5,7 +5,12 @@
     "q": "house wood fence",
     "tier": "A",
     "engine": "pexels",
-    "id": "1029599"
+    "id": "1029599",
+    "w": 4288,
+    "h": 2848,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Fences · Wood & privacy",
@@ -18,7 +23,12 @@
       "by": "Snapwire",
       "by_url": "https://www.pexels.com/@snapwire",
       "url": "https://www.pexels.com/photo/brown-wooden-fence-113726/"
-    }
+    },
+    "w": 4896,
+    "h": 3264,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Fences · Wood & privacy",
@@ -31,7 +41,12 @@
       "by": "Hanno",
       "by_url": "https://www.pexels.com/@hanno",
       "url": "https://www.pexels.com/photo/thuja-trees-growing-behind-weathered-wooden-fence-18758090/"
-    }
+    },
+    "w": 4000,
+    "h": 3000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Fences · Wood & privacy",
@@ -44,7 +59,12 @@
       "by": "Cafer SEVİNÇ",
       "by_url": "https://www.pexels.com/@cafer-sevi-nc-2150308909",
       "url": "https://www.pexels.com/photo/rustic-wooden-plank-texture-for-backgrounds-34410650/"
-    }
+    },
+    "w": 6240,
+    "h": 4160,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Fences · Wood & privacy",
@@ -57,7 +77,12 @@
       "by": "Gene Samit",
       "by_url": "https://www.pexels.com/@gene-samit-546626702",
       "url": "https://www.pexels.com/photo/charming-pennsylvania-cottage-with-white-picket-fence-38038202/"
-    }
+    },
+    "w": 5184,
+    "h": 3888,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Fences · Wood & privacy",
@@ -70,7 +95,12 @@
       "by": "Markus Winkler",
       "by_url": "https://www.pexels.com/@markus-winkler-1430818",
       "url": "https://www.pexels.com/photo/rustic-weathered-wooden-garden-fence-outdoors-30682114/"
-    }
+    },
+    "w": 3999,
+    "h": 2666,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Fences · Wood & privacy",
@@ -83,7 +113,66 @@
       "by": "Pixabay",
       "by_url": "https://www.pexels.com/@pixabay",
       "url": "https://www.pexels.com/photo/person-holding-paintbrush-221027/"
-    }
+    },
+    "w": 4128,
+    "h": 2742,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Fences · Wood & privacy",
+    "slot": "Tall privacy fence (portrait)",
+    "q": "tall wooden privacy fence",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "13441742",
+    "credit": {
+      "by": "Roman Ska",
+      "by_url": "https://www.pexels.com/@roman-ska-3453281",
+      "url": "https://www.pexels.com/photo/fence-with-a-house-number-13441742/"
+    },
+    "w": 3775,
+    "h": 4719,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Fences · Wood & privacy",
+    "slot": "Fence line, vertical",
+    "q": "wooden fence backyard vertical",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "5126445",
+    "credit": {
+      "by": "Anastasia  Shuraeva",
+      "by_url": "https://www.pexels.com/@anastasia-shuraeva",
+      "url": "https://www.pexels.com/photo/a-watering-can-beside-a-wooden-fence-5126445/"
+    },
+    "w": 4230,
+    "h": 6345,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Fences · Wood & privacy",
+    "slot": "Fence posts set, mid-build",
+    "q": "wooden fence post construction",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "37468625",
+    "credit": {
+      "by": "Aurélie  Nomadaventure",
+      "by_url": "https://www.pexels.com/@nomadaventure",
+      "url": "https://www.pexels.com/photo/construction-workers-installing-fence-outdoors-37468625/"
+    },
+    "w": 4024,
+    "h": 6048,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
   },
   {
     "cat": "Fences · Chain-link",
@@ -96,7 +185,12 @@
       "by": "Chris F",
       "by_url": "https://www.pexels.com/@chris-f-38966",
       "url": "https://www.pexels.com/photo/chain-link-metal-fence-9393997/"
-    }
+    },
+    "w": 6016,
+    "h": 4016,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Fences · Chain-link",
@@ -109,7 +203,12 @@
       "by": "Duy Le Duc",
       "by_url": "https://www.pexels.com/@duy-le-duc-1257907900",
       "url": "https://www.pexels.com/photo/close-up-of-a-chicken-wire-fence-25284622/"
-    }
+    },
+    "w": 6000,
+    "h": 3376,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Fences · Chain-link",
@@ -122,7 +221,12 @@
       "by": "Renee B",
       "by_url": "https://www.pexels.com/@renee-b-754610178",
       "url": "https://www.pexels.com/photo/private-property-sign-on-chain-link-fence-29527617/"
-    }
+    },
+    "w": 3948,
+    "h": 2625,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Fences · Chain-link",
@@ -135,7 +239,12 @@
       "by": "Lina Kivaka",
       "by_url": "https://www.pexels.com/@lina",
       "url": "https://www.pexels.com/photo/photo-of-chain-link-fence-4371605/"
-    }
+    },
+    "w": 5616,
+    "h": 3744,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Fences · Chain-link",
@@ -148,7 +257,48 @@
       "by": "Joshua Brown",
       "by_url": "https://www.pexels.com/@lolimjoshingyou",
       "url": "https://www.pexels.com/photo/close-up-of-a-chain-link-fence-with-shadows-36221294/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Fences · Chain-link",
+    "slot": "Chain-link run (portrait)",
+    "q": "chain link fence tall",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "4745025",
+    "credit": {
+      "by": "Jason Dilks",
+      "by_url": "https://www.pexels.com/@jason-dilks-3141664",
+      "url": "https://www.pexels.com/photo/rusty-chained-fence-4745025/"
+    },
+    "w": 2667,
+    "h": 4000,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Fences · Chain-link",
+    "slot": "Chain-link corner post",
+    "q": "chain link fence post",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "4304021",
+    "credit": {
+      "by": "Severus  Jones",
+      "by_url": "https://www.pexels.com/@severus-jones-942216",
+      "url": "https://www.pexels.com/photo/silver-padlocks-on-green-steel-fence-4304021/"
+    },
+    "w": 4000,
+    "h": 6000,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Fences · Ornamental",
@@ -161,7 +311,12 @@
       "by": "Sümeyye Büşra ŞANLI",
       "by_url": "https://www.pexels.com/@luminousroams",
       "url": "https://www.pexels.com/photo/close-up-of-ornate-iron-wrought-fence-details-38235784/"
-    }
+    },
+    "w": 6240,
+    "h": 4160,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Fences · Ornamental",
@@ -174,7 +329,12 @@
       "by": "Curtis Adams",
       "by_url": "https://www.pexels.com/@curtis-adams-1694007",
       "url": "https://www.pexels.com/photo/white-and-brown-houses-under-blue-sky-6510941/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Fences · Ornamental",
@@ -187,7 +347,12 @@
       "by": "Peter Fazekas",
       "by_url": "https://www.pexels.com/@peterfazekas",
       "url": "https://www.pexels.com/photo/green-plants-on-pots-874622/"
-    }
+    },
+    "w": 5447,
+    "h": 3058,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Fences · Ornamental",
@@ -200,7 +365,12 @@
       "by": "Ekaterina Shirshova",
       "by_url": "https://www.pexels.com/@ekaterina-shirshova-1314199",
       "url": "https://www.pexels.com/photo/white-houses-2525329/"
-    }
+    },
+    "w": 4978,
+    "h": 3382,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Fences · Ornamental",
@@ -213,7 +383,48 @@
       "by": "Frank van Dijk",
       "by_url": "https://www.pexels.com/@frank-van-dijk-121009207",
       "url": "https://www.pexels.com/photo/intricate-wrought-iron-metalwork-close-up-36964796/"
-    }
+    },
+    "w": 5539,
+    "h": 3693,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Fences · Ornamental",
+    "slot": "Ornamental panel (portrait)",
+    "q": "black metal fence garden",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "15419592",
+    "credit": {
+      "by": "Ayşegül  Aytören",
+      "by_url": "https://www.pexels.com/@aysegul-aytoren-46790226",
+      "url": "https://www.pexels.com/photo/a-flower-shrub-behind-a-fence-15419592/"
+    },
+    "w": 4000,
+    "h": 6000,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Fences · Ornamental",
+    "slot": "Wrought-iron detail",
+    "q": "wrought iron fence vertical",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "18477122",
+    "credit": {
+      "by": "Markus Winkler",
+      "by_url": "https://www.pexels.com/@markus-winkler-1430818",
+      "url": "https://www.pexels.com/photo/a-wrought-iron-fence-with-ornate-designs-18477122/"
+    },
+    "w": 2667,
+    "h": 3999,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Pool fencing",
@@ -226,7 +437,12 @@
       "by": "wutthichai charoenburi",
       "by_url": "https://www.pexels.com/@wutthichai-charoenburi-553075115",
       "url": "https://www.pexels.com/photo/empty-sunbeds-on-terrace-in-rain-19810871/"
-    }
+    },
+    "w": 5472,
+    "h": 3648,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Pool fencing",
@@ -239,7 +455,12 @@
       "by": "Ariel Paredes",
       "by_url": "https://www.pexels.com/@ariel-paredes-1160955",
       "url": "https://www.pexels.com/photo/swimming-pool-2217170/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Pool fencing",
@@ -252,7 +473,12 @@
       "by": "Ahmet ÇÖTÜR",
       "by_url": "https://www.pexels.com/@ahmetcotur",
       "url": "https://www.pexels.com/photo/pool-fountain-with-a-wide-stream-of-water-19075377/"
-    }
+    },
+    "w": 6720,
+    "h": 4480,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Pool fencing",
@@ -265,7 +491,12 @@
       "by": "Caio",
       "by_url": "https://www.pexels.com/@caio",
       "url": "https://www.pexels.com/photo/photo-of-no-trespassing-pool-sign-13061475/"
-    }
+    },
+    "w": 6048,
+    "h": 4024,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Pool fencing",
@@ -278,7 +509,48 @@
       "by": "Pixabay",
       "by_url": "https://www.pexels.com/@pixabay",
       "url": "https://www.pexels.com/photo/swimming-pool-261238/"
-    }
+    },
+    "w": 2816,
+    "h": 2112,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Pool fencing",
+    "slot": "Pool fence (portrait)",
+    "q": "pool safety fence",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "18378500",
+    "credit": {
+      "by": "Clément Proust",
+      "by_url": "https://www.pexels.com/@clement-proust-363898785",
+      "url": "https://www.pexels.com/photo/swimming-pool-in-a-traditional-resort-18378500/"
+    },
+    "w": 2998,
+    "h": 4497,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Pool fencing",
+    "slot": "Pool enclosure corner",
+    "q": "swimming pool fence backyard",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "26839223",
+    "credit": {
+      "by": "Sarah O'Shea",
+      "by_url": "https://www.pexels.com/@sarah-o-shea-98049248",
+      "url": "https://www.pexels.com/photo/clear-blue-swimming-pool-in-a-summer-garden-26839223/"
+    },
+    "w": 2670,
+    "h": 3560,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Gates & entry",
@@ -291,7 +563,12 @@
       "by": "Max Vakhtbovych",
       "by_url": "https://www.pexels.com/@artbovich",
       "url": "https://www.pexels.com/photo/modern-house-exterior-design-8134821/"
-    }
+    },
+    "w": 7360,
+    "h": 4912,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Gates & entry",
@@ -304,7 +581,12 @@
       "by": "Markus Winkler",
       "by_url": "https://www.pexels.com/@markus-winkler-1430818",
       "url": "https://www.pexels.com/photo/wooden-gate-to-a-property-surrounded-with-green-shrubs-and-trees-10262104/"
-    }
+    },
+    "w": 3999,
+    "h": 2666,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Gates & entry",
@@ -317,7 +599,12 @@
       "by": "Maria Varshavskaya",
       "by_url": "https://www.pexels.com/@maria-varshavskaya-3289186",
       "url": "https://www.pexels.com/photo/dark-passage-with-arched-gates-in-old-building-5031244/"
-    }
+    },
+    "w": 2817,
+    "h": 2007,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Gates & entry",
@@ -330,7 +617,12 @@
       "by": "Gene Samit",
       "by_url": "https://www.pexels.com/@gene-samit-546626702",
       "url": "https://www.pexels.com/photo/closed-wooden-fence-18900649/"
-    }
+    },
+    "w": 3702,
+    "h": 2465,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Gates & entry",
@@ -343,7 +635,12 @@
       "by": "Khurram Shahzad",
       "by_url": "https://www.pexels.com/@khurram-shahzad-283685272",
       "url": "https://www.pexels.com/photo/a-gate-with-an-automatic-sliding-system-13165402/"
-    }
+    },
+    "w": 5664,
+    "h": 4248,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Gates & entry",
@@ -356,7 +653,66 @@
       "by": "Mike Bird",
       "by_url": "https://www.pexels.com/@mikebirdy",
       "url": "https://www.pexels.com/photo/grayscale-photo-of-door-knock-211763/"
-    }
+    },
+    "w": 6000,
+    "h": 3376,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Gates & entry",
+    "slot": "Gate, tall view",
+    "q": "wooden garden gate",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "16728139",
+    "credit": {
+      "by": "Pew Nguyen",
+      "by_url": "https://www.pexels.com/@nguyendesigner",
+      "url": "https://www.pexels.com/photo/wooden-gate-and-plants-around-16728139/"
+    },
+    "w": 4160,
+    "h": 6240,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Gates & entry",
+    "slot": "Driveway gate (portrait)",
+    "q": "metal driveway gate",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "10643339",
+    "credit": {
+      "by": "El Capra",
+      "by_url": "https://www.pexels.com/@el-capra-98488027",
+      "url": "https://www.pexels.com/photo/a-mansion-with-black-metal-gate-10643339/"
+    },
+    "w": 4000,
+    "h": 6000,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Gates & entry",
+    "slot": "Gate hardware detail",
+    "q": "gate latch hinge",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "4529134",
+    "credit": {
+      "by": "Marcos Caio C. Gomes",
+      "by_url": "https://www.pexels.com/@timgomes1",
+      "url": "https://www.pexels.com/photo/rusty-hinge-attached-to-a-wooden-gate-4529134/"
+    },
+    "w": 4000,
+    "h": 5176,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Bollards & site protection",
@@ -369,7 +725,12 @@
       "by": "Jan van der Wolf",
       "by_url": "https://www.pexels.com/@jan-van-der-wolf-11680885",
       "url": "https://www.pexels.com/photo/industrial-building-with-emergency-exit-door-30507327/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Bollards & site protection",
@@ -382,7 +743,12 @@
       "by": "Jan van der Wolf",
       "by_url": "https://www.pexels.com/@jan-van-der-wolf-11680885",
       "url": "https://www.pexels.com/photo/safety-bollards-on-a-road-24827190/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Bollards & site protection",
@@ -395,7 +761,12 @@
       "by": "göksel kuseyrı",
       "by_url": "https://www.pexels.com/@gxll",
       "url": "https://www.pexels.com/photo/rusty-bollard-on-wet-concrete-pier-34964151/"
-    }
+    },
+    "w": 4288,
+    "h": 2848,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Bollards & site protection",
@@ -408,7 +779,12 @@
       "by": "Francesco Ungaro",
       "by_url": "https://www.pexels.com/@francesco-ungaro",
       "url": "https://www.pexels.com/photo/photo-of-a-stop-sign-9696272/"
-    }
+    },
+    "w": 6240,
+    "h": 4160,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Bollards & site protection",
@@ -421,7 +797,30 @@
       "by": "Jan van der Wolf",
       "by_url": "https://www.pexels.com/@jan-van-der-wolf-11680885",
       "url": "https://www.pexels.com/photo/view-of-a-staircase-16091345/"
-    }
+    },
+    "w": 4800,
+    "h": 3200,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Bollards & site protection",
+    "slot": "Bollard (portrait)",
+    "q": "bollard post concrete",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "6283677",
+    "credit": {
+      "by": "Plato Terentev",
+      "by_url": "https://www.pexels.com/@plato-terentev-3804555",
+      "url": "https://www.pexels.com/photo/black-steel-bollards-on-sidewalk-during-nighttime-6283677/"
+    },
+    "w": 2912,
+    "h": 4368,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Decks",
@@ -434,7 +833,12 @@
       "by": "Ngoc Nguyen",
       "by_url": "https://www.pexels.com/@ngoc-nguyen-25423",
       "url": "https://www.pexels.com/photo/outdoor-patio-seating-on-a-sunny-day-in-vietnam-37050707/"
-    }
+    },
+    "w": 6240,
+    "h": 4160,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Decks",
@@ -447,7 +851,12 @@
       "by": "Hai Vu",
       "by_url": "https://www.pexels.com/@hai-vu-1566556",
       "url": "https://www.pexels.com/photo/wooden-furniture-on-wooden-platform-8180361/"
-    }
+    },
+    "w": 3930,
+    "h": 2642,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Decks",
@@ -460,7 +869,12 @@
       "by": "Alec Adriano",
       "by_url": "https://www.pexels.com/@alec",
       "url": "https://www.pexels.com/photo/urban-wooden-deck-with-multi-level-structure-36220309/"
-    }
+    },
+    "w": 7728,
+    "h": 4347,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Decks",
@@ -473,7 +887,12 @@
       "by": "Anton Massalov",
       "by_url": "https://www.pexels.com/@antonhansenphotography",
       "url": "https://www.pexels.com/photo/serene-ocean-view-from-a-deck-rail-31434493/"
-    }
+    },
+    "w": 3840,
+    "h": 2560,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Decks",
@@ -486,7 +905,12 @@
       "by": "Emre  Simsek",
       "by_url": "https://www.pexels.com/@emre-simsek-27565013",
       "url": "https://www.pexels.com/photo/view-of-wooden-stairs-in-a-park-23070382/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Decks",
@@ -499,7 +923,12 @@
       "by": "Ron Lach",
       "by_url": "https://www.pexels.com/@ron-lach",
       "url": "https://www.pexels.com/photo/a-man-working-at-a-construction-site-8830265/"
-    }
+    },
+    "w": 5472,
+    "h": 3648,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Decks",
@@ -512,7 +941,12 @@
       "by": "Andres Daza",
       "by_url": "https://www.pexels.com/@andresdazaph",
       "url": "https://www.pexels.com/photo/a-jacuzzi-table-and-chairs-on-a-terrace-with-view-of-trees-19585294/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Decks",
@@ -525,7 +959,66 @@
       "by": "Curtis Adams",
       "by_url": "https://www.pexels.com/@curtis-adams-1694007",
       "url": "https://www.pexels.com/photo/an-enclosed-wooden-porch-with-red-and-blue-cushions-8031953/"
-    }
+    },
+    "w": 5472,
+    "h": 3648,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Decks",
+    "slot": "Deck & rail (portrait)",
+    "q": "wooden deck railing",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "12411676",
+    "credit": {
+      "by": "coco HACHE",
+      "by_url": "https://www.pexels.com/@coco-hache-243771110",
+      "url": "https://www.pexels.com/photo/white-metal-railing-12411676/"
+    },
+    "w": 3703,
+    "h": 5555,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Decks",
+    "slot": "Deck stairs, vertical",
+    "q": "wooden deck stairs",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "27127429",
+    "credit": {
+      "by": "Alexander Mass",
+      "by_url": "https://www.pexels.com/@rebornfilmes",
+      "url": "https://www.pexels.com/photo/wooden-stairs-in-a-forest-27127429/"
+    },
+    "w": 4160,
+    "h": 6240,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Decks",
+    "slot": "Deck framing, mid-build",
+    "q": "deck construction framing",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "31763538",
+    "credit": {
+      "by": "Clément Proust",
+      "by_url": "https://www.pexels.com/@clement-proust-363898785",
+      "url": "https://www.pexels.com/photo/roof-construction-with-red-tiles-and-wooden-framework-31763538/"
+    },
+    "w": 4672,
+    "h": 7008,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
   },
   {
     "cat": "Pergolas & shade",
@@ -538,7 +1031,12 @@
       "by": "Matheus Bertelli",
       "by_url": "https://www.pexels.com/@bertellifotografia",
       "url": "https://www.pexels.com/photo/brown-wooden-gazebo-near-green-grass-field-13871294/"
-    }
+    },
+    "w": 5424,
+    "h": 3616,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Pergolas & shade",
@@ -551,7 +1049,12 @@
       "by": "Max Vakhtbovych",
       "by_url": "https://www.pexels.com/@artbovich",
       "url": "https://www.pexels.com/photo/photo-of-the-terrace-7587884/"
-    }
+    },
+    "w": 7311,
+    "h": 4879,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Pergolas & shade",
@@ -564,7 +1067,12 @@
       "by": "Chait Goli",
       "by_url": "https://www.pexels.com/@chaitaastic",
       "url": "https://www.pexels.com/photo/a-gazebo-in-the-middle-of-a-garden-4915249/"
-    }
+    },
+    "w": 6000,
+    "h": 3376,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Pergolas & shade",
@@ -577,7 +1085,12 @@
       "by": "Catalin M",
       "by_url": "https://www.pexels.com/@catalin-m-1839309",
       "url": "https://www.pexels.com/photo/footpath-in-orchard-7048278/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Pergolas & shade",
@@ -590,7 +1103,12 @@
       "by": "Marcelo Amantino",
       "by_url": "https://www.pexels.com/@marcelo-amantino-329548",
       "url": "https://www.pexels.com/photo/lantern-hanging-on-brown-wooden-ceiling-982194/"
-    }
+    },
+    "w": 4898,
+    "h": 3265,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Pergolas & shade",
@@ -603,7 +1121,48 @@
       "by": "Jędrzej Koralewski",
       "by_url": "https://www.pexels.com/@jedrzej-koralewski-14125120",
       "url": "https://www.pexels.com/photo/a-small-wooden-house-in-norway-19928448/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Pergolas & shade",
+    "slot": "Pergola post (portrait)",
+    "q": "wooden pergola post",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "17838007",
+    "credit": {
+      "by": "Franco Monsalvo",
+      "by_url": "https://www.pexels.com/@franco-monsalvo-252430633",
+      "url": "https://www.pexels.com/photo/lantern-on-a-street-17838007/"
+    },
+    "w": 3200,
+    "h": 4800,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Pergolas & shade",
+    "slot": "Shade structure, vertical",
+    "q": "pergola backyard",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "34169602",
+    "credit": {
+      "by": "Sasha Vukovic",
+      "by_url": "https://www.pexels.com/@sasha-vukovic-449306304",
+      "url": "https://www.pexels.com/photo/rustic-wooden-pergola-in-tranquil-garden-setting-34169602/"
+    },
+    "w": 2268,
+    "h": 4032,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interlock · Driveways",
@@ -611,7 +1170,12 @@
     "q": "paver driveway",
     "tier": "A",
     "engine": "pexels",
-    "id": "259593"
+    "id": "259593",
+    "w": 5998,
+    "h": 3997,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interlock · Driveways",
@@ -624,7 +1188,12 @@
       "by": "Magda Ehlers",
       "by_url": "https://www.pexels.com/@magda-ehlers-pexels",
       "url": "https://www.pexels.com/photo/red-brick-wall-in-close-up-photography-5349464/"
-    }
+    },
+    "w": 5472,
+    "h": 3648,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interlock · Driveways",
@@ -637,7 +1206,12 @@
       "by": "TXTR",
       "by_url": "https://www.pexels.com/@txtr-1200295",
       "url": "https://www.pexels.com/photo/top-view-of-pavement-17366756/"
-    }
+    },
+    "w": 4032,
+    "h": 2672,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interlock · Driveways",
@@ -650,7 +1224,12 @@
       "by": "Edvin Gál",
       "by_url": "https://www.pexels.com/@edvinphoto",
       "url": "https://www.pexels.com/photo/interlocked-grey-brick-walkway-with-moss-growth-34777206/"
-    }
+    },
+    "w": 5350,
+    "h": 3567,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interlock · Driveways",
@@ -663,7 +1242,12 @@
       "by": "Pixabay",
       "by_url": "https://www.pexels.com/@pixabay",
       "url": "https://www.pexels.com/photo/gray-stone-pathway-207204/"
-    }
+    },
+    "w": 5472,
+    "h": 3648,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interlock · Driveways",
@@ -676,7 +1260,12 @@
       "by": "Marianna Zuzanna",
       "by_url": "https://www.pexels.com/@marianna-zuzanna-498248397",
       "url": "https://www.pexels.com/photo/worker-working-on-pavement-in-rain-16239805/"
-    }
+    },
+    "w": 5760,
+    "h": 3840,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interlock · Driveways",
@@ -689,7 +1278,48 @@
       "by": "Max Vakhtbovych",
       "by_url": "https://www.pexels.com/@artbovich",
       "url": "https://www.pexels.com/photo/clouds-over-house-8092378/"
-    }
+    },
+    "w": 7360,
+    "h": 4912,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Interlock · Driveways",
+    "slot": "Driveway pavers (portrait)",
+    "q": "paver driveway",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "15360454",
+    "credit": {
+      "by": "Moussa Idrissi",
+      "by_url": "https://www.pexels.com/@mographe",
+      "url": "https://www.pexels.com/photo/gaps-between-pavers-15360454/"
+    },
+    "w": 2848,
+    "h": 4288,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Interlock · Driveways",
+    "slot": "Paver edge, laying",
+    "q": "laying paving stones",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "16239801",
+    "credit": {
+      "by": "Marianna Zuzanna",
+      "by_url": "https://www.pexels.com/@marianna-zuzanna-498248397",
+      "url": "https://www.pexels.com/photo/worker-working-with-pavement-pavers-16239801/"
+    },
+    "w": 3691,
+    "h": 5536,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
   },
   {
     "cat": "Interlock · Patios & walkways",
@@ -697,7 +1327,12 @@
     "q": "paver walkway landscaping",
     "tier": "A",
     "engine": "pexels",
-    "id": "5997993"
+    "id": "5997993",
+    "w": 7360,
+    "h": 4912,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interlock · Patios & walkways",
@@ -710,7 +1345,12 @@
       "by": "Derwin  Edwards",
       "by_url": "https://www.pexels.com/@derwin-edwards-163348797",
       "url": "https://www.pexels.com/photo/kitchen-in-house-garden-10855255/"
-    }
+    },
+    "w": 7360,
+    "h": 4912,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interlock · Patios & walkways",
@@ -723,7 +1363,12 @@
       "by": "Magda Ehlers",
       "by_url": "https://www.pexels.com/@magda-ehlers-pexels",
       "url": "https://www.pexels.com/photo/photo-of-wet-cobblestones-13246565/"
-    }
+    },
+    "w": 5472,
+    "h": 3648,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interlock · Patios & walkways",
@@ -736,7 +1381,12 @@
       "by": "Bảo Minh",
       "by_url": "https://www.pexels.com/@b-o-minh-1883288",
       "url": "https://www.pexels.com/photo/charming-garden-pathway-with-blooming-flowers-31182410/"
-    }
+    },
+    "w": 5616,
+    "h": 3744,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interlock · Patios & walkways",
@@ -749,7 +1399,12 @@
       "by": "Curtis Adams",
       "by_url": "https://www.pexels.com/@curtis-adams-1694007",
       "url": "https://www.pexels.com/photo/villa-with-fire-pit-in-yard-8583822/"
-    }
+    },
+    "w": 5472,
+    "h": 3648,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interlock · Patios & walkways",
@@ -762,7 +1417,12 @@
       "by": "Bảo Minh",
       "by_url": "https://www.pexels.com/@b-o-minh-1883288",
       "url": "https://www.pexels.com/photo/scenic-stone-pathway-through-vibrant-wildflowers-32959283/"
-    }
+    },
+    "w": 5472,
+    "h": 3648,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interlock · Patios & walkways",
@@ -775,7 +1435,48 @@
       "by": "Оля Дмитрів",
       "by_url": "https://www.pexels.com/@2148518852",
       "url": "https://www.pexels.com/photo/stone-staircase-with-lush-greenery-in-garden-34087861/"
-    }
+    },
+    "w": 4288,
+    "h": 2848,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Interlock · Patios & walkways",
+    "slot": "Walkway, vertical",
+    "q": "stone walkway garden path",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "4916254",
+    "credit": {
+      "by": "Maria Orlova",
+      "by_url": "https://www.pexels.com/@orlovamaria",
+      "url": "https://www.pexels.com/photo/narrow-pathway-between-green-trees-in-sunshine-4916254/"
+    },
+    "w": 1856,
+    "h": 2784,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Interlock · Patios & walkways",
+    "slot": "Patio pavers (portrait)",
+    "q": "paver patio backyard",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "9173338",
+    "credit": {
+      "by": "Al Garcia",
+      "by_url": "https://www.pexels.com/@garbrio",
+      "url": "https://www.pexels.com/photo/wicker-bench-near-swimming-pool-9173338/"
+    },
+    "w": 3468,
+    "h": 4624,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Retaining & garden walls",
@@ -788,7 +1489,12 @@
       "by": "Jef KoeleWijn",
       "by_url": "https://www.pexels.com/@jef-koelewijn-2150678531",
       "url": "https://www.pexels.com/photo/close-up-of-gabion-wall-with-natural-stones-37340278/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Retaining & garden walls",
@@ -801,7 +1507,12 @@
       "by": "Huys Photography",
       "by_url": "https://www.pexels.com/@huys-photography-202304",
       "url": "https://www.pexels.com/photo/close-up-of-gray-bricks-14408706/"
-    }
+    },
+    "w": 5184,
+    "h": 3888,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Retaining & garden walls",
@@ -814,7 +1525,12 @@
       "by": "Anthony's images",
       "by_url": "https://www.pexels.com/@anthony-s-images-407277901",
       "url": "https://www.pexels.com/photo/textured-stone-wall-with-natural-patterns-35646448/"
-    }
+    },
+    "w": 8192,
+    "h": 5464,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Retaining & garden walls",
@@ -827,7 +1543,12 @@
       "by": "Loifotos",
       "by_url": "https://www.pexels.com/@loifotos",
       "url": "https://www.pexels.com/photo/charming-garden-courtyard-in-da-l-t-vietnam-32808802/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Retaining & garden walls",
@@ -840,7 +1561,12 @@
       "by": "Se Ka Wa",
       "by_url": "https://www.pexels.com/@strannik-sk",
       "url": "https://www.pexels.com/photo/modern-circular-stone-patio-in-coesfeld-park-38220910/"
-    }
+    },
+    "w": 8256,
+    "h": 5504,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Retaining & garden walls",
@@ -853,7 +1579,48 @@
       "by": "Gammel Knecht",
       "by_url": "https://www.pexels.com/@gammel",
       "url": "https://www.pexels.com/photo/a-close-up-of-rocks-and-gravel-16447491/"
-    }
+    },
+    "w": 5456,
+    "h": 3632,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Retaining & garden walls",
+    "slot": "Retaining wall (portrait)",
+    "q": "stone retaining wall",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "33277655",
+    "credit": {
+      "by": "Eren Arıcı",
+      "by_url": "https://www.pexels.com/@eren-arici-718198662",
+      "url": "https://www.pexels.com/photo/lush-terraced-landscape-with-stone-walls-33277655/"
+    },
+    "w": 4000,
+    "h": 6000,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Retaining & garden walls",
+    "slot": "Block wall, mid-build",
+    "q": "concrete block wall construction",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "12276522",
+    "credit": {
+      "by": "Fausto Hernández",
+      "by_url": "https://www.pexels.com/@fausto-hernandez-196511575",
+      "url": "https://www.pexels.com/photo/a-man-constructing-a-hallow-blacks-wall-12276522/"
+    },
+    "w": 4640,
+    "h": 6960,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
   },
   {
     "cat": "Concrete · Driveways & flatwork",
@@ -866,7 +1633,12 @@
       "by": "Max Vakhtbovych",
       "by_url": "https://www.pexels.com/@artbovich",
       "url": "https://www.pexels.com/photo/tiled-floor-driveway-of-a-garage-8134848/"
-    }
+    },
+    "w": 7342,
+    "h": 4900,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Concrete · Driveways & flatwork",
@@ -879,7 +1651,12 @@
       "by": "Marcu Ioachim",
       "by_url": "https://www.pexels.com/@marcu-ioachim-440423",
       "url": "https://www.pexels.com/photo/gray-unfinished-plaster-wall-12901948/"
-    }
+    },
+    "w": 4608,
+    "h": 3072,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Concrete · Driveways & flatwork",
@@ -892,7 +1669,12 @@
       "by": "SÀI GÒN CÔNG TY CP SẢN XUẤT - THƯƠNG MẠI",
       "by_url": "https://www.pexels.com/@betongsmcsg",
       "url": "https://www.pexels.com/photo/construction-workers-smoothing-fresh-concrete-outdoors-37121405/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Concrete · Driveways & flatwork",
@@ -905,7 +1687,12 @@
       "by": "Rodolfo Quirós",
       "by_url": "https://www.pexels.com/@rquiros",
       "url": "https://www.pexels.com/photo/selective-focus-photography-cement-2219024/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Concrete · Driveways & flatwork",
@@ -918,7 +1705,12 @@
       "by": "Erik Mclean",
       "by_url": "https://www.pexels.com/@introspectivedsgn",
       "url": "https://www.pexels.com/photo/modern-sport-car-on-underground-parking-at-night-4062326/"
-    }
+    },
+    "w": 5056,
+    "h": 3371,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Concrete · Driveways & flatwork",
@@ -931,7 +1723,12 @@
       "by": "Vladimir Srajber",
       "by_url": "https://www.pexels.com/@vladimirsrajber",
       "url": "https://www.pexels.com/photo/sidewalk-tiles-and-cement-11806489/"
-    }
+    },
+    "w": 4759,
+    "h": 2859,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Concrete · Driveways & flatwork",
@@ -944,7 +1741,66 @@
       "by": "Sabbir Bhuiyan",
       "by_url": "https://www.pexels.com/@sabbir-bhuiyan-1747552532",
       "url": "https://www.pexels.com/photo/vibrant-fallen-red-blossoms-on-urban-sidewalk-38040905/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Concrete · Driveways & flatwork",
+    "slot": "Fresh slab (portrait)",
+    "q": "concrete slab construction",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "15431625",
+    "credit": {
+      "by": "Orhan Akbaba",
+      "by_url": "https://www.pexels.com/@orhanveliakbaba",
+      "url": "https://www.pexels.com/photo/stack-of-slabs-15431625/"
+    },
+    "w": 4000,
+    "h": 6000,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
+  },
+  {
+    "cat": "Concrete · Driveways & flatwork",
+    "slot": "Flatwork finishing",
+    "q": "concrete finishing trowel",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "5691612",
+    "credit": {
+      "by": "Ksenia Chernaya",
+      "by_url": "https://www.pexels.com/@kseniachernaya",
+      "url": "https://www.pexels.com/photo/crop-man-with-trowels-and-cement-5691612/"
+    },
+    "w": 2537,
+    "h": 3800,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
+  },
+  {
+    "cat": "Concrete · Driveways & flatwork",
+    "slot": "Driveway, vertical",
+    "q": "concrete driveway house",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "12713154",
+    "credit": {
+      "by": "Bilal Mansuri",
+      "by_url": "https://www.pexels.com/@perqued",
+      "url": "https://www.pexels.com/photo/a-concrete-house-with-parked-car-in-garage-12713154/"
+    },
+    "w": 3000,
+    "h": 3750,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Concrete · Foundations",
@@ -957,7 +1813,12 @@
       "by": "Pepe Picon",
       "by_url": "https://www.pexels.com/@pepe-picon-443973565",
       "url": "https://www.pexels.com/photo/aerial-view-of-construction-site-in-leon-mexico-34017008/"
-    }
+    },
+    "w": 4000,
+    "h": 2250,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Concrete · Foundations",
@@ -970,7 +1831,12 @@
       "by": "Peter Dyllong",
       "by_url": "https://www.pexels.com/@peter-dyllong-2158803154",
       "url": "https://www.pexels.com/photo/black-and-white-foundation-construction-site-36606410/"
-    }
+    },
+    "w": 4992,
+    "h": 3327,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Concrete · Foundations",
@@ -983,7 +1849,12 @@
       "by": "Mehmet Turgut  Kirkgoz",
       "by_url": "https://www.pexels.com/@tkirkgoz",
       "url": "https://www.pexels.com/photo/construction-worker-balancing-on-rebar-grid-foundation-37733176/"
-    }
+    },
+    "w": 3495,
+    "h": 2340,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Concrete · Foundations",
@@ -996,7 +1867,12 @@
       "by": "Collab Media",
       "by_url": "https://www.pexels.com/@collab-media-173741945",
       "url": "https://www.pexels.com/photo/close-up-of-mud-15060576/"
-    }
+    },
+    "w": 6720,
+    "h": 4480,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Concrete · Foundations",
@@ -1009,7 +1885,48 @@
       "by": "David Brown",
       "by_url": "https://www.pexels.com/@ninobur",
       "url": "https://www.pexels.com/photo/construction-worker-working-17395034/"
-    }
+    },
+    "w": 3472,
+    "h": 2320,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Concrete · Foundations",
+    "slot": "Foundation forms",
+    "q": "concrete foundation forms",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "29257600",
+    "credit": {
+      "by": "Maren Ferraro",
+      "by_url": "https://www.pexels.com/@maren-ferraro-3055534",
+      "url": "https://www.pexels.com/photo/worker-on-construction-site-with-yellow-boots-29257600/"
+    },
+    "w": 3024,
+    "h": 4032,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
+  },
+  {
+    "cat": "Concrete · Foundations",
+    "slot": "Footing pour",
+    "q": "concrete pouring construction site",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "36847988",
+    "credit": {
+      "by": "Ümit Tektaş",
+      "by_url": "https://www.pexels.com/@umit-tektas-2160382064",
+      "url": "https://www.pexels.com/photo/construction-worker-pouring-concrete-on-job-site-36847988/"
+    },
+    "w": 4128,
+    "h": 6192,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
   },
   {
     "cat": "Concrete · Stamped & decorative",
@@ -1022,7 +1939,12 @@
       "by": "Red Nguyen",
       "by_url": "https://www.pexels.com/@rednguyen",
       "url": "https://www.pexels.com/photo/wooden-sitting-place-with-campfire-in-yard-17677895/"
-    }
+    },
+    "w": 5276,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Concrete · Stamped & decorative",
@@ -1035,7 +1957,12 @@
       "by": "ROMAN ODINTSOV",
       "by_url": "https://www.pexels.com/@roman-odintsov",
       "url": "https://www.pexels.com/photo/paw-prints-on-stone-tiles-5855881/"
-    }
+    },
+    "w": 6720,
+    "h": 4480,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Concrete · Stamped & decorative",
@@ -1048,7 +1975,12 @@
       "by": "Monstera Production",
       "by_url": "https://www.pexels.com/@gabby-k",
       "url": "https://www.pexels.com/photo/brown-and-gray-stone-fragments-7794421/"
-    }
+    },
+    "w": 4000,
+    "h": 2667,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Concrete · Stamped & decorative",
@@ -1061,7 +1993,12 @@
       "by": "Magda Ehlers",
       "by_url": "https://www.pexels.com/@magda-ehlers-pexels",
       "url": "https://www.pexels.com/photo/cobblestone-surface-13246566/"
-    }
+    },
+    "w": 5264,
+    "h": 3544,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Concrete · Stamped & decorative",
@@ -1074,7 +2011,48 @@
       "by": "Jan van der Wolf",
       "by_url": "https://www.pexels.com/@jan-van-der-wolf-11680885",
       "url": "https://www.pexels.com/photo/industrial-interior-with-steel-pillars-and-polished-floor-29482812/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Concrete · Stamped & decorative",
+    "slot": "Stamped detail (portrait)",
+    "q": "stamped concrete texture",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "36062228",
+    "credit": {
+      "by": "Aibek Skakov",
+      "by_url": "https://www.pexels.com/@aibek-skakov-418917601",
+      "url": "https://www.pexels.com/photo/detailed-textured-concrete-surface-with-patterns-36062228/"
+    },
+    "w": 2688,
+    "h": 4032,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Concrete · Stamped & decorative",
+    "slot": "Decorative finish, vertical",
+    "q": "decorative concrete patio",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "35077562",
+    "credit": {
+      "by": "Dedi Kurniawan Mendrofa",
+      "by_url": "https://www.pexels.com/@ogaena",
+      "url": "https://www.pexels.com/photo/artistic-shadows-on-outdoor-patio-with-bar-stools-35077562/"
+    },
+    "w": 2160,
+    "h": 3840,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Steps & porches",
@@ -1087,7 +2065,12 @@
       "by": "Matt Barnard",
       "by_url": "https://www.pexels.com/@matt-barnard-21952098",
       "url": "https://www.pexels.com/photo/apartment-house-decoration-for-halloween-outdoors-6937796/"
-    }
+    },
+    "w": 3008,
+    "h": 2000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Steps & porches",
@@ -1100,7 +2083,12 @@
       "by": "Paula",
       "by_url": "https://www.pexels.com/@paulita",
       "url": "https://www.pexels.com/photo/close-up-photography-of-brown-and-grey-file-concrete-bricks-170434/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Steps & porches",
@@ -1113,7 +2101,12 @@
       "by": "Jan van der Wolf",
       "by_url": "https://www.pexels.com/@jan-van-der-wolf-11680885",
       "url": "https://www.pexels.com/photo/a-white-stairway-with-steps-leading-up-to-a-building-27627775/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Steps & porches",
@@ -1126,7 +2119,12 @@
       "by": "Jan van der Wolf",
       "by_url": "https://www.pexels.com/@jan-van-der-wolf-11680885",
       "url": "https://www.pexels.com/photo/modern-concrete-staircase-with-metal-railings-36272645/"
-    }
+    },
+    "w": 6016,
+    "h": 4016,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Steps & porches",
@@ -1139,7 +2137,48 @@
       "by": "hi room",
       "by_url": "https://www.pexels.com/@hiroom",
       "url": "https://www.pexels.com/photo/porch-of-house-17240698/"
-    }
+    },
+    "w": 7008,
+    "h": 4672,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Steps & porches",
+    "slot": "Front steps (portrait)",
+    "q": "concrete front steps house",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "4228196",
+    "credit": {
+      "by": "Erik Mclean",
+      "by_url": "https://www.pexels.com/@introspectivedsgn",
+      "url": "https://www.pexels.com/photo/blue-door-of-old-brick-building-with-shabby-stairs-4228196/"
+    },
+    "w": 3648,
+    "h": 5472,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Steps & porches",
+    "slot": "Porch entry, vertical",
+    "q": "front porch entry steps",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "38512540",
+    "credit": {
+      "by": "İdil Ceren Çelikler",
+      "by_url": "https://www.pexels.com/@idilcelikler",
+      "url": "https://www.pexels.com/photo/vintage-doorway-with-potted-plants-on-steps-38512540/"
+    },
+    "w": 3646,
+    "h": 5469,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Landscaping · Planting & beds",
@@ -1152,7 +2191,12 @@
       "by": "Ligin Lee",
       "by_url": "https://www.pexels.com/@ligin-lee-274858443",
       "url": "https://www.pexels.com/photo/white-and-pink-flowers-13524789/"
-    }
+    },
+    "w": 5184,
+    "h": 3456,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Landscaping · Planting & beds",
@@ -1165,7 +2209,12 @@
       "by": "Magda Ehlers",
       "by_url": "https://www.pexels.com/@magda-ehlers-pexels",
       "url": "https://www.pexels.com/photo/bark-on-the-ground-9890699/"
-    }
+    },
+    "w": 5472,
+    "h": 3648,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Landscaping · Planting & beds",
@@ -1178,7 +2227,12 @@
       "by": "Maria Tyutina",
       "by_url": "https://www.pexels.com/@mtyutina",
       "url": "https://www.pexels.com/photo/green-flower-buds-with-green-leaves-7947356/"
-    }
+    },
+    "w": 5472,
+    "h": 3648,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Landscaping · Planting & beds",
@@ -1191,7 +2245,12 @@
       "by": "Abenezer Muluken",
       "by_url": "https://www.pexels.com/@abenezer",
       "url": "https://www.pexels.com/photo/modern-architectural-pathway-with-trimmed-hedges-36713682/"
-    }
+    },
+    "w": 6600,
+    "h": 4400,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Landscaping · Planting & beds",
@@ -1204,7 +2263,12 @@
       "by": "Li Sun",
       "by_url": "https://www.pexels.com/@823sl",
       "url": "https://www.pexels.com/photo/smooth-river-rocks-in-outdoor-setting-29554915/"
-    }
+    },
+    "w": 6125,
+    "h": 5344,
+    "orientation": "square",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Landscaping · Planting & beds",
@@ -1217,7 +2281,12 @@
       "by": "Neville Hawkins",
       "by_url": "https://www.pexels.com/@neville-hawkins-558322852",
       "url": "https://www.pexels.com/photo/lush-garden-pathway-with-colorful-flowers-in-summer-37266505/"
-    }
+    },
+    "w": 4890,
+    "h": 3017,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Lawns, sod & grading",
@@ -1230,7 +2299,12 @@
       "by": "adrian vieriu",
       "by_url": "https://www.pexels.com/@printexstar",
       "url": "https://www.pexels.com/photo/green-grass-on-the-field-11654274/"
-    }
+    },
+    "w": 4608,
+    "h": 3456,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Lawns, sod & grading",
@@ -1243,7 +2317,12 @@
       "by": "Max Vakhtbovych",
       "by_url": "https://www.pexels.com/@artbovich",
       "url": "https://www.pexels.com/photo/house-backyard-with-lawn-green-grass-7546775/"
-    }
+    },
+    "w": 6843,
+    "h": 4650,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Lawns, sod & grading",
@@ -1256,7 +2335,12 @@
       "by": "Anna Shvets",
       "by_url": "https://www.pexels.com/@shvetsa",
       "url": "https://www.pexels.com/photo/crop-worker-laying-grass-roll-5231236/"
-    }
+    },
+    "w": 6240,
+    "h": 4160,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Lawns, sod & grading",
@@ -1269,7 +2353,12 @@
       "by": "hi room",
       "by_url": "https://www.pexels.com/@hiroom",
       "url": "https://www.pexels.com/photo/house-with-terrace-17158688/"
-    }
+    },
+    "w": 8192,
+    "h": 5464,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Lawns, sod & grading",
@@ -1282,7 +2371,30 @@
       "by": "Atlantic Ambience",
       "by_url": "https://www.pexels.com/@freestockpro",
       "url": "https://www.pexels.com/photo/shadows-cast-on-fresh-soil-12940879/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Lawns, sod & grading",
+    "slot": "Fresh sod (portrait)",
+    "q": "laying sod lawn",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "5231237",
+    "credit": {
+      "by": "Anna Shvets",
+      "by_url": "https://www.pexels.com/@shvetsa",
+      "url": "https://www.pexels.com/photo/crop-man-with-turf-roll-5231237/"
+    },
+    "w": 4160,
+    "h": 6240,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
   },
   {
     "cat": "Excavation & site prep",
@@ -1295,7 +2407,12 @@
       "by": "Valentin Angel Fernandez",
       "by_url": "https://www.pexels.com/@vafphotos",
       "url": "https://www.pexels.com/photo/a-person-using-a-mini-excavator-14846286/"
-    }
+    },
+    "w": 5472,
+    "h": 3648,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Excavation & site prep",
@@ -1308,7 +2425,12 @@
       "by": "Peter Dyllong",
       "by_url": "https://www.pexels.com/@peter-dyllong-2158803154",
       "url": "https://www.pexels.com/photo/excavator-at-industrial-construction-site-in-black-and-white-36606405/"
-    }
+    },
+    "w": 5184,
+    "h": 3456,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Excavation & site prep",
@@ -1321,7 +2443,12 @@
       "by": "ready made",
       "by_url": "https://www.pexels.com/@readymade",
       "url": "https://www.pexels.com/photo/small-truck-parked-near-modern-building-on-street-3964342/"
-    }
+    },
+    "w": 4240,
+    "h": 2832,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Excavation & site prep",
@@ -1334,7 +2461,12 @@
       "by": "D Goug",
       "by_url": "https://www.pexels.com/@d-goug-211350543",
       "url": "https://www.pexels.com/photo/drainage-pipe-installation-in-elk-grove-trench-37627673/"
-    }
+    },
+    "w": 6000,
+    "h": 3368,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Excavation & site prep",
@@ -1347,7 +2479,48 @@
       "by": "Airam Dato-on",
       "by_url": "https://www.pexels.com/@airamdphoto",
       "url": "https://www.pexels.com/photo/gravel-on-ground-on-shore-15186541/"
-    }
+    },
+    "w": 3072,
+    "h": 2048,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Excavation & site prep",
+    "slot": "Excavator on site",
+    "q": "excavator digging construction",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "38520033",
+    "credit": {
+      "by": "Vadym Alyekseyenko",
+      "by_url": "https://www.pexels.com/@vadym-alyekseyenko-137433856",
+      "url": "https://www.pexels.com/photo/large-excavator-in-construction-site-outdoors-38520033/"
+    },
+    "w": 3901,
+    "h": 5851,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
+  },
+  {
+    "cat": "Excavation & site prep",
+    "slot": "Trench, vertical",
+    "q": "construction trench digging",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "5579584",
+    "credit": {
+      "by": "CONSTRUCCIÓN  TOTAL",
+      "by_url": "https://www.pexels.com/@construccion-total-2464540",
+      "url": "https://www.pexels.com/photo/construction-worker-on-site-5579584/"
+    },
+    "w": 4312,
+    "h": 5760,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
   },
   {
     "cat": "Demolition & haul-away",
@@ -1360,7 +2533,12 @@
       "by": "Tom Fisk",
       "by_url": "https://www.pexels.com/@tomfisk",
       "url": "https://www.pexels.com/photo/destroyed-house-interior-16863840/"
-    }
+    },
+    "w": 8622,
+    "h": 5743,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Demolition & haul-away",
@@ -1373,7 +2551,12 @@
       "by": "Markus Winkler",
       "by_url": "https://www.pexels.com/@markus-winkler-1430818",
       "url": "https://www.pexels.com/photo/construction-site-in-city-13758319/"
-    }
+    },
+    "w": 3999,
+    "h": 2667,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Demolition & haul-away",
@@ -1386,7 +2569,12 @@
       "by": "Andre",
       "by_url": "https://www.pexels.com/@andre-124356440",
       "url": "https://www.pexels.com/photo/muldenkipper-27627498/"
-    }
+    },
+    "w": 4032,
+    "h": 2268,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Demolition & haul-away",
@@ -1399,7 +2587,12 @@
       "by": "Peter Dyllong",
       "by_url": "https://www.pexels.com/@peter-dyllong-2158803154",
       "url": "https://www.pexels.com/photo/abandoned-construction-site-with-tarp-and-tiles-36311213/"
-    }
+    },
+    "w": 5184,
+    "h": 3456,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Demolition & haul-away",
@@ -1412,7 +2605,48 @@
       "by": "Timothy Huliselan",
       "by_url": "https://www.pexels.com/@timothy-huliselan-205951426",
       "url": "https://www.pexels.com/photo/large-green-dumpster-in-urban-setting-31868429/"
-    }
+    },
+    "w": 4000,
+    "h": 3000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Demolition & haul-away",
+    "slot": "Demolition, vertical",
+    "q": "demolition debris construction",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "31249540",
+    "credit": {
+      "by": "Freek Wolsink",
+      "by_url": "https://www.pexels.com/@freek-wolsink-508219",
+      "url": "https://www.pexels.com/photo/urban-rubble-from-building-demolition-site-31249540/"
+    },
+    "w": 4000,
+    "h": 6000,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
+  },
+  {
+    "cat": "Demolition & haul-away",
+    "slot": "Debris bin",
+    "q": "construction waste container",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "9669805",
+    "credit": {
+      "by": "Mathias Reding",
+      "by_url": "https://www.pexels.com/@matreding",
+      "url": "https://www.pexels.com/photo/industrial-trash-container-9669805/"
+    },
+    "w": 3989,
+    "h": 5982,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
   },
   {
     "cat": "Drainage & grading",
@@ -1425,7 +2659,12 @@
       "by": "Joseph Russo",
       "by_url": "https://www.pexels.com/@joseph-russo-430180075",
       "url": "https://www.pexels.com/photo/pipe-with-sewage-15954727/"
-    }
+    },
+    "w": 6016,
+    "h": 4016,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Drainage & grading",
@@ -1438,7 +2677,12 @@
       "by": "Dudubangbang Travel",
       "by_url": "https://www.pexels.com/@dudubangbang",
       "url": "https://www.pexels.com/photo/serene-reflection-of-autumn-leaves-in-stone-basin-29520308/"
-    }
+    },
+    "w": 4096,
+    "h": 2300,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Drainage & grading",
@@ -1451,7 +2695,12 @@
       "by": "Sergei Starostin",
       "by_url": "https://www.pexels.com/@sejio402",
       "url": "https://www.pexels.com/photo/urban-pipework-construction-site-close-up-29274530/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Drainage & grading",
@@ -1464,7 +2713,30 @@
       "by": "ready made",
       "by_url": "https://www.pexels.com/@readymade",
       "url": "https://www.pexels.com/photo/water-dripping-from-drain-spout-3964796/"
-    }
+    },
+    "w": 4240,
+    "h": 2832,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Drainage & grading",
+    "slot": "Drain pipe, vertical",
+    "q": "drainage pipe trench",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "30147821",
+    "credit": {
+      "by": "mohamed abdelghaffar",
+      "by_url": "https://www.pexels.com/@moh-adbelghaffar",
+      "url": "https://www.pexels.com/photo/stack-of-large-concrete-pipes-in-rural-field-30147821/"
+    },
+    "w": 4128,
+    "h": 6192,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
   },
   {
     "cat": "Framing & custom builds",
@@ -1472,7 +2744,12 @@
     "q": "house framing crew",
     "tier": "A",
     "engine": "pexels",
-    "id": "8961065"
+    "id": "8961065",
+    "w": 7809,
+    "h": 5206,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Framing & custom builds",
@@ -1485,7 +2762,12 @@
       "by": "D Goug",
       "by_url": "https://www.pexels.com/@d-goug-211350543",
       "url": "https://www.pexels.com/photo/new-home-construction-in-elk-grove-california-33043393/"
-    }
+    },
+    "w": 6000,
+    "h": 3368,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Framing & custom builds",
@@ -1498,7 +2780,12 @@
       "by": "Yasin Aydın",
       "by_url": "https://www.pexels.com/@yasinaydin",
       "url": "https://www.pexels.com/photo/exhibition-in-wooden-building-12343245/"
-    }
+    },
+    "w": 6240,
+    "h": 4160,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Framing & custom builds",
@@ -1511,7 +2798,12 @@
       "by": "Raphael Brasileiro",
       "by_url": "https://www.pexels.com/@phael",
       "url": "https://www.pexels.com/photo/steel-frame-of-a-building-roofing-8633645/"
-    }
+    },
+    "w": 5184,
+    "h": 3456,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Framing & custom builds",
@@ -1524,7 +2816,12 @@
       "by": "Brett Jordan",
       "by_url": "https://www.pexels.com/@brettjordan",
       "url": "https://www.pexels.com/photo/residential-home-construction-and-renovation-28885519/"
-    }
+    },
+    "w": 4608,
+    "h": 3456,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Framing & custom builds",
@@ -1537,7 +2834,12 @@
       "by": "David Guerrero",
       "by_url": "https://www.pexels.com/@davidguerrero",
       "url": "https://www.pexels.com/photo/pavement-to-house-and-garage-doors-15267098/"
-    }
+    },
+    "w": 6038,
+    "h": 4017,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Framing & custom builds",
@@ -1550,7 +2852,66 @@
       "by": "terry narcissan tsui",
       "by_url": "https://www.pexels.com/@narcissan",
       "url": "https://www.pexels.com/photo/upward-view-of-building-under-construction-in-hong-kong-34145627/"
-    }
+    },
+    "w": 4608,
+    "h": 3456,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Framing & custom builds",
+    "slot": "Stud wall (portrait)",
+    "q": "wood framing stud wall construction",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "8830256",
+    "credit": {
+      "by": "Ron Lach",
+      "by_url": "https://www.pexels.com/@ron-lach",
+      "url": "https://www.pexels.com/photo/a-man-at-a-construction-site-8830256/"
+    },
+    "w": 3648,
+    "h": 5472,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
+  },
+  {
+    "cat": "Framing & custom builds",
+    "slot": "Framed opening",
+    "q": "house framing construction interior",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "8817834",
+    "credit": {
+      "by": "Ron Lach",
+      "by_url": "https://www.pexels.com/@ron-lach",
+      "url": "https://www.pexels.com/photo/construction-of-framework-of-house-with-softwood-materials-8817834/"
+    },
+    "w": 3599,
+    "h": 5399,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
+  },
+  {
+    "cat": "Framing & custom builds",
+    "slot": "Shed frame, vertical",
+    "q": "shed construction wood frame",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "9831422",
+    "credit": {
+      "by": "Faridvisuals .",
+      "by_url": "https://www.pexels.com/@faridvisuals-2004493",
+      "url": "https://www.pexels.com/photo/building-wooden-shed-on-meadow-9831422/"
+    },
+    "w": 3024,
+    "h": 4032,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
   },
   {
     "cat": "Interior renovations",
@@ -1558,7 +2919,12 @@
     "q": "kitchen renovation",
     "tier": "A",
     "engine": "pexels",
-    "id": "2724748"
+    "id": "2724748",
+    "w": 5497,
+    "h": 3665,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interior renovations",
@@ -1566,7 +2932,12 @@
     "q": "renovated living room",
     "tier": "A",
     "engine": "pexels",
-    "id": "2988860"
+    "id": "2988860",
+    "w": 6016,
+    "h": 4016,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interior renovations",
@@ -1574,7 +2945,12 @@
     "q": "renovated dining room",
     "tier": "A",
     "engine": "pexels",
-    "id": "1080696"
+    "id": "1080696",
+    "w": 4000,
+    "h": 6000,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interior renovations",
@@ -1582,7 +2958,12 @@
     "q": "renovated bedroom",
     "tier": "A",
     "engine": "pexels",
-    "id": "6585757"
+    "id": "6585757",
+    "w": 7360,
+    "h": 4912,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interior renovations",
@@ -1590,7 +2971,12 @@
     "q": "interior renovation in progress",
     "tier": "A",
     "engine": "pexels",
-    "id": "3990359"
+    "id": "3990359",
+    "w": 3000,
+    "h": 2000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interior renovations",
@@ -1598,7 +2984,12 @@
     "q": "drywall finishing",
     "tier": "A",
     "engine": "pexels",
-    "id": "5691622"
+    "id": "5691622",
+    "w": 2537,
+    "h": 3800,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interior renovations",
@@ -1611,7 +3002,12 @@
       "by": "Alexander F Ungerer",
       "by_url": "https://www.pexels.com/@alexander-f-ungerer-157458816",
       "url": "https://www.pexels.com/photo/mosaic-tiles-in-a-bathroom-19666087/"
-    }
+    },
+    "w": 7728,
+    "h": 5152,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interior renovations",
@@ -1624,7 +3020,12 @@
       "by": "Peter  Vang",
       "by_url": "https://www.pexels.com/@peter-vang-2157328093",
       "url": "https://www.pexels.com/photo/spacious-empty-basement-room-with-carpet-flooring-35493895/"
-    }
+    },
+    "w": 7680,
+    "h": 4320,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interior renovations",
@@ -1637,7 +3038,12 @@
       "by": "Vladimir Srajber",
       "by_url": "https://www.pexels.com/@vladimirsrajber",
       "url": "https://www.pexels.com/photo/a-close-up-shot-of-a-person-putting-tile-levelers-11806490/"
-    }
+    },
+    "w": 5568,
+    "h": 3712,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Interior renovations",
@@ -1650,7 +3056,84 @@
       "by": "Ikke mist deg selv Goshawk",
       "by_url": "https://www.pexels.com/@ikke-mist-deg-selv-goshawk-66352007",
       "url": "https://www.pexels.com/photo/decoration-on-classic-indoors-interior-9036949/"
-    }
+    },
+    "w": 5616,
+    "h": 3744,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Interior renovations",
+    "slot": "Built-in cabinetry (portrait)",
+    "q": "built in shelving cabinetry",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "38311091",
+    "credit": {
+      "by": "Bilguun Gantumur",
+      "by_url": "https://www.pexels.com/@bilguun-gantumur-2162568235",
+      "url": "https://www.pexels.com/photo/modern-kitchen-interior-with-marble-accents-38311091/"
+    },
+    "w": 4160,
+    "h": 6240,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Interior renovations",
+    "slot": "Drywall, unfinished",
+    "q": "drywall interior construction",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "6474313",
+    "credit": {
+      "by": "Tima Miroshnichenko",
+      "by_url": "https://www.pexels.com/@tima-miroshnichenko",
+      "url": "https://www.pexels.com/photo/wooden-materials-in-a-room-6474313/"
+    },
+    "w": 3593,
+    "h": 5390,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
+  },
+  {
+    "cat": "Interior renovations",
+    "slot": "Trim & finish detail",
+    "q": "interior trim carpentry",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "19102486",
+    "credit": {
+      "by": "Robert So",
+      "by_url": "https://www.pexels.com/@robertkso",
+      "url": "https://www.pexels.com/photo/close-up-of-wooden-handrail-19102486/"
+    },
+    "w": 4000,
+    "h": 5122,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Interior renovations",
+    "slot": "Basement finish, vertical",
+    "q": "finished basement interior",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "15798785",
+    "credit": {
+      "by": "Francesco Ungaro",
+      "by_url": "https://www.pexels.com/@francesco-ungaro",
+      "url": "https://www.pexels.com/photo/ladder-in-renovated-building-15798785/"
+    },
+    "w": 4160,
+    "h": 6240,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Exterior reno · siding & roofing",
@@ -1663,7 +3146,12 @@
       "by": "Robert So",
       "by_url": "https://www.pexels.com/@robertkso",
       "url": "https://www.pexels.com/photo/construction-workers-working-in-front-of-green-beautiful-house-14074835/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Exterior reno · siding & roofing",
@@ -1676,7 +3164,12 @@
       "by": "Ryan  Stephens",
       "by_url": "https://www.pexels.com/@rstephens",
       "url": "https://www.pexels.com/photo/roof-repair-and-construction-in-fort-worth-33404981/"
-    }
+    },
+    "w": 8256,
+    "h": 5504,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Exterior reno · siding & roofing",
@@ -1689,7 +3182,12 @@
       "by": "Ryan  Stephens",
       "by_url": "https://www.pexels.com/@rstephens",
       "url": "https://www.pexels.com/photo/roof-installation-on-brick-house-in-fort-worth-33404080/"
-    }
+    },
+    "w": 8221,
+    "h": 5481,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Exterior reno · siding & roofing",
@@ -1702,7 +3200,12 @@
       "by": "Jan van der Wolf",
       "by_url": "https://www.pexels.com/@jan-van-der-wolf-11680885",
       "url": "https://www.pexels.com/photo/modern-blue-and-white-architectural-roof-design-35073947/"
-    }
+    },
+    "w": 5669,
+    "h": 3780,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Exterior reno · siding & roofing",
@@ -1715,7 +3218,12 @@
       "by": "Ryan  Stephens",
       "by_url": "https://www.pexels.com/@rstephens",
       "url": "https://www.pexels.com/photo/workers-renovating-roof-of-brick-house-in-texas-37677476/"
-    }
+    },
+    "w": 5929,
+    "h": 3953,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Exterior reno · siding & roofing",
@@ -1728,7 +3236,48 @@
       "by": "Warren Griffiths",
       "by_url": "https://www.pexels.com/@photoeightyeight",
       "url": "https://www.pexels.com/photo/blue-and-red-wooden-house-facade-20542611/"
-    }
+    },
+    "w": 9126,
+    "h": 6728,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Exterior reno · siding & roofing",
+    "slot": "Siding, vertical",
+    "q": "house siding installation",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "34007142",
+    "credit": {
+      "by": "Chris Shafer",
+      "by_url": "https://www.pexels.com/@christafaari",
+      "url": "https://www.pexels.com/photo/construction-worker-fixing-roof-on-ladder-outdoors-34007142/"
+    },
+    "w": 2111,
+    "h": 3138,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
+  },
+  {
+    "cat": "Exterior reno · siding & roofing",
+    "slot": "Roof detail (portrait)",
+    "q": "roof shingles house",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "38218884",
+    "credit": {
+      "by": "quang vinh",
+      "by_url": "https://www.pexels.com/@vietnamcows",
+      "url": "https://www.pexels.com/photo/rustic-wooden-attic-window-on-shingled-roof-38218884/"
+    },
+    "w": 4128,
+    "h": 6192,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Curb appeal & finished homes",
@@ -1736,7 +3285,12 @@
     "q": "house exterior curb appeal",
     "tier": "A",
     "engine": "pexels",
-    "id": "259588"
+    "id": "259588",
+    "w": 5999,
+    "h": 3995,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Curb appeal & finished homes",
@@ -1744,7 +3298,12 @@
     "q": "modern home exterior",
     "tier": "A",
     "engine": "pexels",
-    "id": "280222"
+    "id": "280222",
+    "w": 4288,
+    "h": 2848,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Curb appeal & finished homes",
@@ -1752,7 +3311,12 @@
     "q": "custom home dusk",
     "tier": "A",
     "engine": "pexels",
-    "id": "1396122"
+    "id": "1396122",
+    "w": 5056,
+    "h": 3371,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Curb appeal & finished homes",
@@ -1765,7 +3329,12 @@
       "by": "George Njukeng",
       "by_url": "https://www.pexels.com/@george-njukeng-424970372",
       "url": "https://www.pexels.com/photo/facades-of-suburban-houses-15504477/"
-    }
+    },
+    "w": 3936,
+    "h": 2624,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Curb appeal & finished homes",
@@ -1778,7 +3347,12 @@
       "by": "Clay Elliot",
       "by_url": "https://www.pexels.com/@ibidsy",
       "url": "https://www.pexels.com/photo/brown-and-white-house-near-green-grass-field-and-trees-5524164/"
-    }
+    },
+    "w": 5981,
+    "h": 3987,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Curb appeal & finished homes",
@@ -1791,7 +3365,12 @@
       "by": "Neriman Özaydın",
       "by_url": "https://www.pexels.com/@neriman-ozaydin-450444468",
       "url": "https://www.pexels.com/photo/wooden-house-renovated-only-in-half-16690918/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Curb appeal & finished homes",
@@ -1804,7 +3383,48 @@
       "by": "Max Vakhtbovych",
       "by_url": "https://www.pexels.com/@artbovich",
       "url": "https://www.pexels.com/photo/frontage-of-a-residential-house-with-garden-8134817/"
-    }
+    },
+    "w": 7360,
+    "h": 4912,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Curb appeal & finished homes",
+    "slot": "Home frontage (portrait)",
+    "q": "house front exterior",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "32666364",
+    "credit": {
+      "by": "Mr RightGames",
+      "by_url": "https://www.pexels.com/@mr-rightgames-2153262562",
+      "url": "https://www.pexels.com/photo/modern-urban-house-with-unique-design-elements-32666364/"
+    },
+    "w": 3506,
+    "h": 4520,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Curb appeal & finished homes",
+    "slot": "Entry & walkway, vertical",
+    "q": "house entrance walkway",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "5293168",
+    "credit": {
+      "by": "HONG SON",
+      "by_url": "https://www.pexels.com/@hson",
+      "url": "https://www.pexels.com/photo/stone-walkway-between-houses-5293168/"
+    },
+    "w": 3648,
+    "h": 5472,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Crew, tools & equipment",
@@ -1812,7 +3432,12 @@
     "q": "crew reviewing plans",
     "tier": "A",
     "engine": "pexels",
-    "id": "1216589"
+    "id": "1216589",
+    "w": 5015,
+    "h": 3343,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Crew, tools & equipment",
@@ -1820,7 +3445,12 @@
     "q": "construction tools flat lay",
     "tier": "A",
     "engine": "pexels",
-    "id": "8985454"
+    "id": "8985454",
+    "w": 6144,
+    "h": 3456,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Crew, tools & equipment",
@@ -1828,7 +3458,12 @@
     "q": "cordless drill flooring",
     "tier": "A",
     "engine": "pexels",
-    "id": "1249611"
+    "id": "1249611",
+    "w": 3600,
+    "h": 2400,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Crew, tools & equipment",
@@ -1841,7 +3476,12 @@
       "by": "Joaquin Carfagna",
       "by_url": "https://www.pexels.com/@joaquin-carfagna-3131171",
       "url": "https://www.pexels.com/photo/construction-workers-on-a-street-18111488/"
-    }
+    },
+    "w": 6240,
+    "h": 4160,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Crew, tools & equipment",
@@ -1854,7 +3494,12 @@
       "by": "RDNE Stock project",
       "by_url": "https://www.pexels.com/@rdne",
       "url": "https://www.pexels.com/photo/close-up-photo-of-yellow-heavy-duty-glove-in-a-pocket-7782947/"
-    }
+    },
+    "w": 6413,
+    "h": 4275,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Crew, tools & equipment",
@@ -1867,7 +3512,12 @@
       "by": "Trần Phan Phạm Lê",
       "by_url": "https://www.pexels.com/@phantran",
       "url": "https://www.pexels.com/photo/industrial-excavator-at-worksite-in-vinh-long-37268708/"
-    }
+    },
+    "w": 5781,
+    "h": 3854,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Crew, tools & equipment",
@@ -1880,7 +3530,12 @@
       "by": "Aidan Hunnisett",
       "by_url": "https://www.pexels.com/@aidan-hunnisett-2156988086",
       "url": "https://www.pexels.com/photo/construction-worker-in-safety-gear-at-roadside-site-34859873/"
-    }
+    },
+    "w": 4096,
+    "h": 2730,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
   },
   {
     "cat": "Crew, tools & equipment",
@@ -1893,6 +3548,65 @@
       "by": "Саша Алалыкин",
       "by_url": "https://www.pexels.com/@sash2s",
       "url": "https://www.pexels.com/photo/construction-tools-for-construction-upoven-rasp-knife-tape-measure-17419794/"
-    }
+    },
+    "w": 6000,
+    "h": 4000,
+    "orientation": "landscape",
+    "focal": "center",
+    "stage": "finished"
+  },
+  {
+    "cat": "Crew, tools & equipment",
+    "slot": "Worker on site (portrait)",
+    "q": "construction worker working site",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "36601725",
+    "credit": {
+      "by": "Harrun  Muhammad",
+      "by_url": "https://www.pexels.com/@harrun-muhammad-116282236",
+      "url": "https://www.pexels.com/photo/construction-worker-at-urban-building-site-36601725/"
+    },
+    "w": 3024,
+    "h": 4032,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
+  },
+  {
+    "cat": "Crew, tools & equipment",
+    "slot": "Tools on site, vertical",
+    "q": "construction tools jobsite",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "33336596",
+    "credit": {
+      "by": "Pew Nguyen",
+      "by_url": "https://www.pexels.com/@nguyendesigner",
+      "url": "https://www.pexels.com/photo/dusty-surveying-equipment-inside-a-workshop-33336596/"
+    },
+    "w": 4160,
+    "h": 6240,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
+  },
+  {
+    "cat": "Crew, tools & equipment",
+    "slot": "Crew at work",
+    "q": "construction crew working",
+    "tier": "A",
+    "engine": "pexels",
+    "id": "12203657",
+    "credit": {
+      "by": "Ali  Alcántara",
+      "by_url": "https://www.pexels.com/@alialcantara",
+      "url": "https://www.pexels.com/photo/men-beside-a-truck-12203657/"
+    },
+    "w": 4640,
+    "h": 6960,
+    "orientation": "portrait",
+    "focal": "center",
+    "stage": "in-progress"
   }
 ]

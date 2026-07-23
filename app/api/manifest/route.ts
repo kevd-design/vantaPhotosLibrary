@@ -8,6 +8,10 @@ export async function GET(req: NextRequest) {
   const { searchParams } = new URL(req.url);
   const tier = searchParams.get("tier")?.toUpperCase();
   const categorySlug = searchParams.get("category");
+  // Shape filters — a consumer asks for the shape its slot needs, not a specific
+  // photo. ?orientation=portrait is the one that unblocks tall layouts.
+  const orientation = searchParams.get("orientation")?.toLowerCase();
+  const stage = searchParams.get("stage")?.toLowerCase();
 
   const categories = await prisma.category.findMany({
     orderBy: { sortOrder: "asc" },
@@ -24,6 +28,8 @@ export async function GET(req: NextRequest) {
     category.images
       .filter((image) => !tier || image.tier === tier)
       .map((image) => toManifestImage({ ...image, category }))
+      .filter((image) => !orientation || image.orientation === orientation)
+      .filter((image) => !stage || image.stage === stage)
   );
 
   const allImages = categories.flatMap((c) => c.images);
@@ -36,6 +42,11 @@ export async function GET(req: NextRequest) {
         categories: categories.length,
         tierA: allImages.filter((i) => i.tier === "A").length,
         tierB: allImages.filter((i) => i.tier === "B").length,
+        // Coverage by shape. A consumer can see at a glance whether the library
+        // can actually serve a portrait slot before it asks for one.
+        landscape: allImages.filter((i) => i.orientation === "landscape").length,
+        portrait: allImages.filter((i) => i.orientation === "portrait").length,
+        square: allImages.filter((i) => i.orientation === "square").length,
       },
       categories: filteredCategories.map((c) => ({
         id: c.id,

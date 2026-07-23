@@ -1,5 +1,6 @@
 import { PrismaClient } from "@prisma/client";
 import { slugify } from "../lib/slug";
+import { orientationOf } from "../lib/manifest";
 import seedData from "./seed-data.json";
 
 const prisma = new PrismaClient();
@@ -12,6 +13,13 @@ type SeedRecord = {
   engine: string;
   id?: string;
   credit?: { by: string; by_url: string; url: string };
+  // Shape metadata (see prisma/schema.prisma). Optional so a hand-added record
+  // without dimensions still seeds; orientation is derived when absent.
+  w?: number;
+  h?: number;
+  orientation?: string;
+  focal?: string;
+  stage?: string;
 };
 
 async function main() {
@@ -52,6 +60,11 @@ async function main() {
         creditBy: r.credit?.by ?? null,
         creditByUrl: r.credit?.by_url ?? null,
         creditUrl: r.credit?.url ?? null,
+        width: r.w ?? null,
+        height: r.h ?? null,
+        orientation: r.orientation ?? orientationOf(r.w ?? null, r.h ?? null),
+        focal: r.focal ?? "center",
+        stage: r.stage ?? null,
         sortOrder,
       },
       create: {
@@ -65,6 +78,11 @@ async function main() {
         creditBy: r.credit?.by ?? null,
         creditByUrl: r.credit?.by_url ?? null,
         creditUrl: r.credit?.url ?? null,
+        width: r.w ?? null,
+        height: r.h ?? null,
+        orientation: r.orientation ?? orientationOf(r.w ?? null, r.h ?? null),
+        focal: r.focal ?? "center",
+        stage: r.stage ?? null,
         sortOrder,
       },
     });
